@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Finder — Black Friday deals, checked by hand</title>
+<meta name="description" content="Black Friday 2026 deals from Best Buy, Walmart, Amazon and Target. Every price read at the store on 28 Nov 2026, with an honest verdict on each one.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="wordmark" href="#/">Friday Finder</a>
+  <p class="tagline">Black Friday deals, checked by hand.</p>
+</header>
+
+<section class="hero">
+  <h1>Every deal below was checked on 28 Nov 2026.</h1>
+  <p>16 deals from 4 stores. Each price was read on the store's own page or in a deals roundup that names the store, and each deal carries an honest verdict: a new low, a strong price, or just a routine sale. No inflated "was" prices, no invented deals.</p>
+  <p class="hero-fact"><strong>Biggest cut:</strong> Hisense 98" QD5 TV, $799.99 at Best Buy — $1,700 off.</p>
+</section>
+
+<section class="toolbar" aria-label="Find deals">
+  <div class="toolbar-row">
+    <label class="search-label" for="q">Search</label>
+    <input id="q" type="search" placeholder="Try &quot;headphones&quot;, &quot;Switch&quot;, or &quot;TV&quot;" autocomplete="off">
+  </div>
+  <div class="toolbar-row chips" role="group" aria-label="Category">
+    <button type="button" data-category="" class="chip active" aria-pressed="true">All</button>
+    <button type="button" data-category="tv" class="chip" aria-pressed="false">TVs &amp; Streaming</button>
+    <button type="button" data-category="audio" class="chip" aria-pressed="false">Audio</button>
+    <button type="button" data-category="gaming" class="chip" aria-pressed="false">Gaming</button>
+    <button type="button" data-category="phones" class="chip" aria-pressed="false">Phones &amp; Wearables</button>
+    <button type="button" data-category="computers" class="chip" aria-pressed="false">Computers &amp; Tablets</button>
+  </div>
+  <div class="toolbar-row selects">
+    <label>Store
+      <select id="store">
+        <option value="">All stores</option>
+        <option value="best-buy">Best Buy</option>
+        <option value="walmart">Walmart</option>
+        <option value="amazon">Amazon</option>
+        <option value="target">Target</option>
+      </select>
+    </label>
+    <label>Minimum discount
+      <select id="minDiscount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Verdict
+      <select id="verdict">
+        <option value="">Any verdict</option>
+        <option value="new-low">New low</option>
+        <option value="strong">Strong price</option>
+        <option value="routine">Routine sale</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="score">Best deal score</option>
+        <option value="discount">Biggest discount</option>
+        <option value="savings">Biggest saving</option>
+        <option value="price-asc">Price: low to high</option>
+        <option value="price-desc">Price: high to low</option>
+      </select>
+    </label>
+    <label class="saved-only"><input id="savedOnly" type="checkbox"> Saved only</label>
+  </div>
+</section>
+
+<p id="count" class="count" aria-live="polite"></p>
+<main id="results"></main>
+
+<footer class="site-footer">
+  <h2>How these deals were checked</h2>
+  <p>Every price on this page was read on 28 Nov 2026, either on the store's own product page (Best Buy, Target) or in The Shortcut's Black Friday roundup, which lists the store and the price it checked that Friday afternoon. Each deal links to the store page for that exact product. Where a second store's price was checked the same day, the deal page shows it in a comparison table.</p>
+  <p>Deal score runs 0–99: the discount percentage, plus a bonus for the verdict (new low 20, strong price 12, routine sale 4), plus up to 10 points for the dollars saved. A small cut on a brand-new item scores low on purpose — that is the honest signal.</p>
+  <p>Prices move fast on Black Friday weekend and stock runs out. The store page is the final word; if it shows a different price, the deal has changed or ended.</p>
+  <p class="fine">Friday Finder is an independent deal guide. It is not affiliated with Best Buy, Walmart, Amazon, Target, or any brand listed. Prices in US dollars, before tax.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
